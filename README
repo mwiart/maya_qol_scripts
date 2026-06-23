@@ -1,0 +1,42 @@
+# Maya QoL Scripts
+
+A collection of quality-of-life scripts for Autodesk Maya that should be native features.
+
+## Description
+
+All scripts in this repository were written by me and are completely independent from one another.
+
+Each script can be executed directly from Maya's Script Editor or simply by dragging and dropping the file into the Maya viewport.
+
+## Executing Scripts
+
+You can use the scripts in several ways:
+
+* Execute them directly from Maya's Script Editor.
+* Drag and drop the script file into the Maya viewport.
+* Import and call them from your own Python scripts using the file name as the module name.
+
+## Dependencies
+
+* Tested on Maya 2026.
+* Compatibility with older or newer Maya versions is not guaranteed.
+* Some scripts require additional modules such as:
+
+  * `re`
+  * `PySide6`
+
+Please refer to individual script documentation for specific requirements.
+
+## Questions / Bug Reports
+
+If you encounter a bug, have a question, or would like to suggest an improvement, feel free to contact me:
+
+**Email:** [wiartmathis.cg@gmail.com](mailto:wiartmathis.cg@gmail.com)
+
+Contributions are also welcome through pull requests.
+
+## Author
+
+**Mathis Wiart**
+
+Email: [wiartmathis.cg@gmail.com](mailto:wiartmathis.cg@gmail.com)
